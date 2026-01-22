@@ -1,0 +1,15 @@
+{
+  "name": "electron-tutorial-app",
+  "version": "1.0.0",
+  "description": "A tutorial on how to build a baseic electron app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Bill Orange",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^40.0.0"
+  }
+}
